@@ -1,0 +1,13 @@
+# Node / React
+node_modules/
+**/node_modules/
+**/.cache/
+*.log
+
+# 빌드 결과물
+dist/
+build/
+frontend/build/
+
+# 기타
+.DS_Store

@@ -1,0 +1,40 @@
+.pagination {
+  margin-top: 2rem;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+
+  > * {
+    cursor: pointer;
+  }
+}
+.pagination__arrow {
+  color: #999;
+  transition: all 0.25s;
+}
+
+.pagination__arrow:hover {
+  color: #000;
+}
+
+.pagination__link {
+  transition: all 0.25s;
+  padding: 0.2rem 0.6rem;
+  border-radius: 0.3rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 2rem;
+  height: 2rem;
+}
+
+.pagination__link:hover {
+  background-color: #eee;
+}
+
+.pagination__link__active {
+  background-color: #333;
+  color: #fefefe;
+  font-weight: bold;
+}
